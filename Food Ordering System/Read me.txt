@@ -1,0 +1,28 @@
+# HCI Food Ordering System
+
+A simple Human-Computer Interaction (HCI) project built using Python.  
+This project simulates a basic food ordering system with a focus on user interface design and usability.
+
+---
+
+## Features
+- Simple and user-friendly interface  
+- Food menu display  
+- Basic ordering system  
+- Easy navigation for users  
+
+---
+
+## Purpose
+This project was created as part of an HCI (Human-Computer Interaction) assignment to demonstrate basic UI design principles and user interaction flow using Python.
+
+---
+
+## Language Used
+- Python
+
+---
+
+## How to Run
+1. Install Python on your system  
+2. Run the file:
